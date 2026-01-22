@@ -18,7 +18,7 @@ export default function Test() {
         {usuarios.data?.map(usuario => (
           <li
             key={usuario.id}
-            className="p-2 bg-gray-100 rounded hover:bg-gray-200 transition"
+            className="p-2 bg-gray-100 rounded hover:bg-gray-200 transition text-gray-800"
           >
             {usuario.nome}
           </li>
@@ -31,7 +31,7 @@ export default function Test() {
           value={nome}
           onChange={e => setNome(e.target.value)}
           placeholder="Digite um nome"
-          className="flex-1 p-2 border border-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-blue-400"
+          className="flex-1 p-2 border border-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-blue-400 text-gray-800"
         />
         <button
           onClick={() => criarUsuario.mutate({ nome })}
